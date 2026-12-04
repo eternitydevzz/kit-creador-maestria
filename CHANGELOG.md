@@ -2,6 +2,11 @@
 
 Lo nuevo arriba. Versiones: MAJOR rompe algo, MINOR añade sin romper, PATCH arregla.
 
+## 1.3.0 - 2026-12-04
+
+### Añadido
+- Skill `adaptar-para-subir`: deja imágenes y vídeos listos para subir a Instagram, Facebook o TikTok (JPEG de 1080 de ancho, sin metadatos ni manifiesto C2PA, con la ubicación elegida). Funciona en Mac y Windows; necesita `exiftool` y `ffmpeg`.
+
 ## 1.2.0 - 2026-11-17
 
 ### Añadido

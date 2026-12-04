@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/licencia-MIT-blue" alt="Licencia MIT">
-  <img src="https://img.shields.io/badge/versión-1.2.0-green" alt="Versión 1.2.0">
+  <img src="https://img.shields.io/badge/versión-1.3.0-green" alt="Versión 1.3.0">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-orange" alt="Plugin de Claude Code">
 </p>
 
@@ -22,6 +22,7 @@
 | `crear-skills` | Crea, mejora y prueba una skill de principio a fin | "Crea una skill para ..." · "Mi skill no se activa" |
 | `crear-repos` | Crea un proyecto completo (app, plugin o motor) y lo publica en GitHub | "Quiero una herramienta que ..." · "Sube mi proyecto a GitHub" |
 | `mejorar-plan-apps` | Revisa el plan de una app con datos reales, le pone nota con una rúbrica de 11 criterios y, con tu OK, lo reescribe | "Revisa el plan" · "Mejora el plan" · "Ponle nota al plan" |
+| `adaptar-para-subir` | Deja imágenes y vídeos listos para Instagram, Facebook o TikTok: JPEG de 1080, sin metadatos de AI (C2PA) y con la ubicación que elijas. Necesita `exiftool` y `ffmpeg` | "Adáptalos para subir" · "Límpiales los metadatos" |
 
 ## Cómo funciona
 
