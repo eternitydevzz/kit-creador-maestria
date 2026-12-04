@@ -1,6 +1,6 @@
 # Kit Creador Maestría · manual para Claude
 
-Plugin de Claude Code con tres skills: **crear-skills** (crear, mejorar y probar skills), **mejorar-plan-apps** (revisar y mejorar el plan de una app) y **crear-repos** (crear proyectos completos en GitHub: app local, plugin de skills o motor de scripts, con la estructura Maestría e instaladores para Mac y Windows).
+Plugin de Claude Code con cuatro skills: **crear-skills** (crear, mejorar y probar skills), **mejorar-plan-apps** (revisar y mejorar el plan de una app), **adaptar-para-subir** (dejar imágenes y vídeos listos para redes, sin metadatos de AI) y **crear-repos** (crear proyectos completos en GitHub: app local, plugin de skills o motor de scripts, con la estructura Maestría e instaladores para Mac y Windows).
 
 **Habla siempre en español**, claro y sencillo.
 
@@ -24,6 +24,7 @@ Plugin de Claude Code con tres skills: **crear-skills** (crear, mejorar y probar
 
 - `.claude-plugin/`: `plugin.json` (nombre, versión) y `marketplace.json` (catálogo). El `name` del plugin es igual en los dos.
 - `skills/crear-skills/`: SKILL.md, `references/` (escribir, probar, fuentes), `assets/plantilla-SKILL.md` y `scripts/revisar_skill.sh`.
+- `skills/adaptar-para-subir/`: SKILL.md y `scripts/adaptar.sh` (necesita `exiftool` y `ffmpeg`).
 - `skills/crear-repos/`: SKILL.md, `references/` (tipos, construir, plugins, readme, archivos-repo, seguridad, fuentes), `assets/` (plantillas de README, CLAUDE.md, INSTALAR.md, instaladores Mac y Windows, `.gitignore`, `.gitattributes`, JSON del plugin) y `scripts/revisar_repo.sh`.
 - Los archivos de `assets/` son **plantillas a propósito**: llevan `<...>` para rellenar. No los rellenes aquí.
 
