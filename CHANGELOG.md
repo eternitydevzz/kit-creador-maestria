@@ -2,6 +2,11 @@
 
 Lo nuevo arriba. Versiones: MAJOR rompe algo, MINOR añade sin romper, PATCH arregla.
 
+## 1.4.0 - 2026-12-05
+
+### Añadido
+- Skill `crear-plan-apps`: crea desde cero el plan de una app nueva (entrevista, SPEC.md, 2-3 formas de construirla y PLAN.md con fases que se prueban; la fase 1 siempre con datos reales). No escribe código. Es la pareja de `mejorar-plan-apps`.
+
 ## 1.3.0 - 2026-12-04
 
 ### Añadido

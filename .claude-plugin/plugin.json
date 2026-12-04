@@ -1,8 +1,8 @@
 {
   "name": "kit-creador-maestria",
   "displayName": "Kit Creador Maestría",
-  "description": "Cuatro skills: crear-skills para crear skills de Claude que funcionan, crear-repos para crear proyectos completos (app, plugin o motor) en GitHub con instaladores para Mac y Windows, mejorar-plan-apps para revisar y mejorar el plan de una app y adaptar-para-subir para dejar imágenes y vídeos listos para Instagram, Facebook o TikTok sin metadatos de AI",
-  "version": "1.3.0",
+  "description": "Cinco skills: crear-skills para crear skills de Claude que funcionan, crear-repos para crear proyectos completos (app, plugin o motor) en GitHub con instaladores para Mac y Windows, crear-plan-apps para crear desde cero el plan de una app, mejorar-plan-apps para revisar y mejorar el plan de una app y adaptar-para-subir para dejar imágenes y vídeos listos para Instagram, Facebook o TikTok sin metadatos de AI",
+  "version": "1.4.0",
   "author": {
     "name": "Código Maestría"
   },
